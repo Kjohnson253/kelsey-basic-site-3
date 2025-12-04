@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Explorer - Top Destinations</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #006699;
+            color: white;
+            padding: 1em 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #004466;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 1em;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #003355;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 2em;
+        }
+
+        .destination {
+            background: white;
+            margin: 1em;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+            transition: transform 0.3s;
+        }
+
+        .destination:hover {
+            transform: scale(1.03);
+        }
+
+        .destination img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .destination h2 {
+            margin: 0;
+            padding: 1em;
+            background-color: #006699;
+            color: white;
+        }
+
+        .destination p {
+            padding: 1em;
+        }
+
+        footer {
+            background-color: #006699;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            margin-top: 2em;
+        }
+
+        @media (max-width: 768px) {
+            .destination {
+                width: 90%;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+
+    <header>
+        <h1>World Explorer</h1>
+        <p>Your guide to unforgettable travel experiences</p>
+    </header>
+
+    <nav>
+        <a href="Pages/greece-experience.html">Greece</a>
+        <a href="Pages/mexico-experience.html">Mexico</a>
+        <a href="Pages/africa-exerpience.html">Africa</a>
+    </nav>
+
+    <div class="container">
+        <div class="destination" id="greece"> <a href="Pages/greece.html">
+            <img src="Images/Greece.jpeg" .small-img {
+  height: 250px;
+  width: auto;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+  object-fit: cover;
+}
+alt="Greece"></a>
+            <h2>Greece</h2>
+            <p>Explore the ancient ruins, stunning islands, and rich culture of Greece. From Athens to Santorini, beauty is everywhere.</p>
+        </div>.
+
+
+        <div class="destination" id="mexico"><a href="Pages/mexico.html">
+            <img src="Images/Mexico.jpeg" alt="Mexico"></a>
+            <h2>Mexico</h2>
+            <p>Experience vibrant cities, delicious cuisine, and breathtaking beaches in Mexico. A destination full of color and life.</p>
+        </div>
+
+        <div class="destination" id="africa"> <a href="Pages/africa.html">
+            <img src="Images/africa.jpeg" alt="Africa"></a>
+            <h2>Africa</h2>
+            <p>Discover the vast landscapes, diverse wildlife, and deep history of Africa. A continent of adventure and wonder.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 World Explorer. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+ 

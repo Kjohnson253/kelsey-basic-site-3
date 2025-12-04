@@ -1,0 +1,105 @@
+/* ====== General Styles ====== */
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* ====== Header ====== */
+header {
+    background-color: #006699;
+    color: white;
+    padding: 1.5em 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+/* ====== Navigation ====== */
+nav {
+    background-color: #004466;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    padding: 1em;
+    display: inline-block;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background-color: #003355;
+}
+
+/* ====== Main Container ====== */
+/* You can use Grid for layout variety */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2em;
+    padding: 2em;
+    justify-items: center;
+}
+
+/* ====== Destination Cards ====== */
+.destination {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    width: 100%;
+    max-width: 320px;
+}
+
+.destination:hover {
+    transform: scale(1.03);
+}
+
+.destination img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.destination h2 {
+    margin: 0;
+    padding: 1em;
+    background-color: #006699;
+    color: white;
+}
+
+.destination p {
+    padding: 1em;
+}
+
+/* ====== Footer ====== */
+footer {
+    background-color: #006699;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    margin-top: 2em;
+}
+
+/* ====== Responsive Design ====== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.6em;
+    }
+
+    nav a {
+        padding: 0.8em;
+        font-size: 0.9em;
+    }
+
+    .destination img {
+        height: 180px;
+    }
+}
